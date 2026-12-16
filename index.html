@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A small responsive website for testing GitHub Pages.">
+  <title>Prime Press | Test Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Prime Press Test home">
+      <span class="brand-mark">P</span>
+      <span>Prime Press <small>TEST WEBSITE</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="index2.html">Second page</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">GITHUB PAGES TEST</span>
+        <h1>Your website is<br><span>ready to go live.</span></h1>
+        <p>This is a small demo site to check that GitHub Pages publishes your HTML, CSS, JavaScript, and image files correctly.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="index2.html">Open second page <span aria-hidden="true">→</span></a>
+          <button class="button secondary" id="testButton" type="button">Test JavaScript</button>
+        </div>
+        <p class="status" id="statusMessage" role="status">JavaScript test is waiting.</p>
+      </div>
+      <div class="hero-art">
+        <img src="images/website-test.svg" alt="Illustration of a website displayed on a laptop">
+        <div class="floating-tag">HTML + CSS + JS</div>
+      </div>
+    </section>
+
+    <section class="checks" aria-labelledby="checks-title">
+      <div class="section-heading">
+        <span class="eyebrow">QUICK CHECK</span>
+        <h2 id="checks-title">What are we testing?</h2>
+      </div>
+      <div class="check-grid">
+        <article class="check-card">
+          <span class="card-icon">01</span>
+          <h3>Page navigation</h3>
+          <p>Use the menu to move between the two HTML pages.</p>
+          <span class="check-label">HTML</span>
+        </article>
+        <article class="check-card">
+          <span class="card-icon">02</span>
+          <h3>Visual design</h3>
+          <p>Check the layout, colors, typography, and mobile responsiveness.</p>
+          <span class="check-label">CSS</span>
+        </article>
+        <article class="check-card">
+          <span class="card-icon">03</span>
+          <h3>Interactive button</h3>
+          <p>Press the JavaScript test button and see the message change.</p>
+          <span class="check-label">JavaScript</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Prime Press · GitHub Pages Test</span>
+    <span>Static website demo</span>
+  </footer>
+</body>
+</html>
